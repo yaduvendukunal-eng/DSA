@@ -16,12 +16,8 @@ class Solution {
         }
         String str="";
         while(!st.isEmpty()){
-            str = str + st.pop();
+            str = st.pop()+str;
         }
-        String rev="";
-        for(int i=str.length()-1;i>=0;i--){
-            rev += str.charAt(i);
-        }
-        return rev;
+        return str;
     }
 }
